@@ -11,6 +11,7 @@ Hi, I'm Emmanuel T. Check out my repos!
 | Project Name | Web Page | Link |  
 |--------------|----------|------|  
 | mtc-backend-prod | No Page Configured | [GitHub](https://github.com/devbird007/mtc-backend-prod.git) |  
+| mtc-frontend-prod | No Page Configured | [GitHub](https://github.com/devbird007/mtc-frontend-prod.git) |  
 | mtc-infra-prod | No Page Configured | [GitHub](https://github.com/devbird007/mtc-infra-prod.git) |  
 
 ---
